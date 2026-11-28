@@ -45,7 +45,7 @@
 #text(size: 18pt, fill: teal)[#subtitle]
 #if byline != none [#parbreak()#byline]
 #v(6pt)
-#text(size: 9pt, fill: muted)[Version 0.1 · 28 November 2026 · Not peer reviewed]
+#text(size: 9pt, fill: muted)[Version 0.1 · 28 November 2026 · Not peer reviewed · DOI: #link("https://doi.org/10.5281/zenodo.24625358")[10.5281/zenodo.24625358]]
 
 #label[ABSTRACT]
 
@@ -200,7 +200,7 @@ Combinatorially, each initially undecided $k$-subset defines a hyperedge on its 
 
 The accompanying repository contains the frozen masking protocol, a compact projection of the two public source shards, exact integer numerators and denominators for every replay, the independent oracle, and the editable manuscript. Run `python reproduce.py` from its root to recompute the tables and figure without a network connection. The optional extractor verifies both upstream SHA-256 digests. No benchmark prompts or generated program text are redistributed.
 
-This is an AI-assisted research draft: problem formulation, derivations, code and prose were developed with an AI coding assistant. The checks reported here were run locally. No independent human review, institutional affiliation, DOI, or venue acceptance is claimed.
+This is an AI-assisted research draft: problem formulation, derivations, code and prose were developed with an AI coding assistant. The checks reported here were run locally. No independent human review, institutional affiliation, or venue acceptance is claimed.
 
 #pagebreak()
 #set text(size: 11pt)

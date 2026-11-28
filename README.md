@@ -1,6 +1,8 @@
 # Which Outputs Should We Grade?
 **Minimax Audits for Frozen-Pool pass@k** · Luke6B · 研究预印本 v0.1 · 2026-11-28 · 未经同行评审
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24625358.svg)](https://doi.org/10.5281/zenodo.24625358)
+
 [英文论文（PDF）](paper.pdf) · [中文论文导读与证明](PAPER.zh-CN.md) · [查新记录](DEEP_RESEARCH_prior-art.md) · [逐项结果](results/replay.csv)
 
 模型已经为每道题生成了一批答案。现在钱只够给一部分补判：该判哪些，才能让这批答案的 `pass@k` 分数尽可能确定？
@@ -62,7 +64,7 @@ python tools/build_pdf.py     # builds paper.pdf with bundled fonts
 
 ### 发布与许可说明
 
-当前版本由 **Luke6B** 在 AI 辅助下完成，尚无独立人工复核；论文与查新记录均不主张全球首创、机构背书或 DOI。
+当前版本由 **Luke6B** 在 AI 辅助下完成，尚无独立人工复核；论文与查新记录均不主张全球首创或机构背书。归档 DOI：[10.5281/zenodo.24625358](https://doi.org/10.5281/zenodo.24625358)（跨版本总 DOI：[10.5281/zenodo.24625357](https://doi.org/10.5281/zenodo.24625357)）。
 
 本仓库采用双许可协议：
 - **代码**（`audit.py`、`reproduce.py`、`tests/`、`tools/`、`.github/`）：基于 [MIT License](LICENSE) 开源；

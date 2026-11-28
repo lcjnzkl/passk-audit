@@ -4,6 +4,7 @@ type: software
 title: "Which Outputs Should We Grade? Minimax Audits for Frozen-Pool pass@k"
 version: "0.1.0"
 date-released: "2026-11-28"
+doi: "10.5281/zenodo.24625358"
 license: MIT
 repository-code: "https://github.com/lcjnzkl/passk-audit"
 authors:
