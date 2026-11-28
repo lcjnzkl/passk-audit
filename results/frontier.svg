@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 270" role="img">
+<title>Worst-case remaining pass@5 interval width by additional audit budget</title>
+<desc>Separate StarCoderBase temperature panels; lower is better. Points are independently planned horizons, not stages of a single optimal order.</desc>
+<rect width="820" height="270" fill="white"/>
+<g font-family="Libertinus Serif, Georgia, serif" font-size="13" fill="#20272b">
+<text x="40" y="22" font-size="16" font-weight="bold">Temperature 0.2</text>
+<path d="M40,193.0h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="35" y="197.0">0.00</text>
+<path d="M40,155.5h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="35" y="159.5">0.25</text>
+<path d="M40,118.0h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="35" y="122.0">0.50</text>
+<path d="M40,80.5h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="35" y="84.5">0.75</text>
+<path d="M40,43.0h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="35" y="47.0">1.00</text>
+<text text-anchor="middle" x="40.0" y="211">0%</text>
+<text text-anchor="middle" x="125.0" y="211">25%</text>
+<text text-anchor="middle" x="210.0" y="211">50%</text>
+<text text-anchor="middle" x="295.0" y="211">75%</text>
+<text text-anchor="middle" x="380.0" y="211">100%</text>
+<polyline points="40.00,92.90 74.00,100.76 125.00,112.25 210.00,132.67 295.00,158.21 380.00,193.00" fill="none" stroke="#525e73" stroke-width="2.5" stroke-dasharray="2 4"/>
+<circle cx="40.00" cy="92.90" r="2.5" fill="#525e73"/>
+<circle cx="74.00" cy="100.76" r="2.5" fill="#525e73"/>
+<circle cx="125.00" cy="112.25" r="2.5" fill="#525e73"/>
+<circle cx="210.00" cy="132.67" r="2.5" fill="#525e73"/>
+<circle cx="295.00" cy="158.21" r="2.5" fill="#525e73"/>
+<circle cx="380.00" cy="193.00" r="2.5" fill="#525e73"/>
+<polyline points="40.00,92.90 74.00,117.28 125.00,137.33 210.00,163.08 295.00,182.15 380.00,193.00" fill="none" stroke="#ab4919" stroke-width="2.5" stroke-dasharray="8 3"/>
+<circle cx="40.00" cy="92.90" r="2.5" fill="#ab4919"/>
+<circle cx="74.00" cy="117.28" r="2.5" fill="#ab4919"/>
+<circle cx="125.00" cy="137.33" r="2.5" fill="#ab4919"/>
+<circle cx="210.00" cy="163.08" r="2.5" fill="#ab4919"/>
+<circle cx="295.00" cy="182.15" r="2.5" fill="#ab4919"/>
+<circle cx="380.00" cy="193.00" r="2.5" fill="#ab4919"/>
+<polyline points="40.00,92.90 74.00,118.28 125.00,139.88 210.00,165.05 295.00,183.51 380.00,193.00" fill="none" stroke="#116b59" stroke-width="2.5"/>
+<circle cx="40.00" cy="92.90" r="2.5" fill="#116b59"/>
+<circle cx="74.00" cy="118.28" r="2.5" fill="#116b59"/>
+<circle cx="125.00" cy="139.88" r="2.5" fill="#116b59"/>
+<circle cx="210.00" cy="165.05" r="2.5" fill="#116b59"/>
+<circle cx="295.00" cy="183.51" r="2.5" fill="#116b59"/>
+<circle cx="380.00" cy="193.00" r="2.5" fill="#116b59"/>
+<text x="445" y="22" font-size="16" font-weight="bold">Temperature 0.8</text>
+<path d="M445,193.0h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="440" y="197.0">0.00</text>
+<path d="M445,155.5h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="440" y="159.5">0.25</text>
+<path d="M445,118.0h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="440" y="122.0">0.50</text>
+<path d="M445,80.5h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="440" y="84.5">0.75</text>
+<path d="M445,43.0h340" stroke="#dce1e2"/>
+<text text-anchor="end" x="440" y="47.0">1.00</text>
+<text text-anchor="middle" x="445.0" y="211">0%</text>
+<text text-anchor="middle" x="530.0" y="211">25%</text>
+<text text-anchor="middle" x="615.0" y="211">50%</text>
+<text text-anchor="middle" x="700.0" y="211">75%</text>
+<text text-anchor="middle" x="785.0" y="211">100%</text>
+<polyline points="445.00,65.65 479.00,65.86 530.00,66.50 615.00,72.43 700.00,100.30 785.00,193.00" fill="none" stroke="#525e73" stroke-width="2.5" stroke-dasharray="2 4"/>
+<circle cx="445.00" cy="65.65" r="2.5" fill="#525e73"/>
+<circle cx="479.00" cy="65.86" r="2.5" fill="#525e73"/>
+<circle cx="530.00" cy="66.50" r="2.5" fill="#525e73"/>
+<circle cx="615.00" cy="72.43" r="2.5" fill="#525e73"/>
+<circle cx="700.00" cy="100.30" r="2.5" fill="#525e73"/>
+<circle cx="785.00" cy="193.00" r="2.5" fill="#525e73"/>
+<polyline points="445.00,65.65 479.00,80.79 530.00,100.16 615.00,133.28 700.00,164.24 785.00,193.00" fill="none" stroke="#ab4919" stroke-width="2.5" stroke-dasharray="8 3"/>
+<circle cx="445.00" cy="65.65" r="2.5" fill="#ab4919"/>
+<circle cx="479.00" cy="80.79" r="2.5" fill="#ab4919"/>
+<circle cx="530.00" cy="100.16" r="2.5" fill="#ab4919"/>
+<circle cx="615.00" cy="133.28" r="2.5" fill="#ab4919"/>
+<circle cx="700.00" cy="164.24" r="2.5" fill="#ab4919"/>
+<circle cx="785.00" cy="193.00" r="2.5" fill="#ab4919"/>
+<polyline points="445.00,65.65 479.00,82.56 530.00,104.60 615.00,138.87 700.00,172.10 785.00,193.00" fill="none" stroke="#116b59" stroke-width="2.5"/>
+<circle cx="445.00" cy="65.65" r="2.5" fill="#116b59"/>
+<circle cx="479.00" cy="82.56" r="2.5" fill="#116b59"/>
+<circle cx="530.00" cy="104.60" r="2.5" fill="#116b59"/>
+<circle cx="615.00" cy="138.87" r="2.5" fill="#116b59"/>
+<circle cx="700.00" cy="172.10" r="2.5" fill="#116b59"/>
+<circle cx="785.00" cy="193.00" r="2.5" fill="#116b59"/>
+<text text-anchor="middle" x="410" y="233">Additional budget (% of unjudged groups)</text>
+<path d="M145,255h35" stroke="#116b59" stroke-width="3"/>
+<text x="187" y="259">Minimax</text>
+<path d="M320,255h35" stroke="#ab4919" stroke-width="3" stroke-dasharray="8 3"/>
+<text x="362" y="259">One-step greedy</text>
+<path d="M500,255h35" stroke="#525e73" stroke-width="3" stroke-dasharray="2 4"/>
+<text x="542" y="259">Round robin</text>
+</g></svg>

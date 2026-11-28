@@ -1,0 +1,25 @@
+{
+  "revision": "64df476ca24ffa9e4205827bbdaaa8761df75a71",
+  "splits": {
+    "0.2": {
+      "source_path": "humaneval.py.bigcode_15b_1000m.0.2.reworded/test-00000-of-00001.parquet",
+      "sha256": "f1151b19460e360fa9bdd4a5a5572b4e3326f5c9d9539ce7a20d5c0256087178",
+      "source_tasks_by_slot_count": {
+        "200": 161
+      },
+      "excluded_fewer_than_ten": [],
+      "included_tasks": 161,
+      "conflicting_groups_in_retained_slots": 0
+    },
+    "0.8": {
+      "source_path": "humaneval.py.bigcode_15b_1000m.0.8.reworded/test-00000-of-00001.parquet",
+      "sha256": "c0ba7fa8921147564e6bfb1a87a1be992d5efe619a350868b3db77094dda1925",
+      "source_tasks_by_slot_count": {
+        "50": 161
+      },
+      "excluded_fewer_than_ten": [],
+      "included_tasks": 161,
+      "conflicting_groups_in_retained_slots": 0
+    }
+  }
+}

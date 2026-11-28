@@ -1,0 +1,33 @@
+Content License — Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Luke6B
+
+Scope of Dual Licensing in This Repository
+------------------------------------------
+1. Software / Code (MIT License — see `LICENSE`):
+   All source code, tests, scripts, and workflow definitions (`audit.py`,
+   `reproduce.py`, `tests/`, `tools/`, `.github/`) are licensed under the
+   MIT License.
+
+2. Manuscript, Documentation, and Derived Result Artifacts (CC BY 4.0):
+   The research note manuscript, translations, protocols, bibliography,
+   documentation, and generated result artifacts (`paper.typ`, `paper.pdf`,
+   `PAPER.zh-CN.md`, `README.md`, `PROTOCOL.md`, `DEEP_RESEARCH_prior-art.md`,
+   `data/README.md`, `references.bib`, and `results/*`) are licensed under the
+   Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+   Full legal text:
+   https://creativecommons.org/licenses/by/4.0/legalcode
+
+   Under CC BY 4.0, you are free to:
+   - Share — copy and redistribute the material in any medium or format
+   - Adapt — remix, transform, and build upon the material for any purpose,
+     even commercially.
+   Under the condition of Attribution — you must give appropriate credit,
+   provide a link to the license, and indicate if changes were made.
+
+3. Upstream Data Notice:
+   The projection in `data/pools.csv` and metadata in `data/provenance.json`
+   are derived from pinned public MultiPL-E / StarCoderBase completion records.
+   Upstream materials remain subject to their original upstream terms; see
+   `data/README.md` for details.

@@ -1,0 +1,22 @@
+{
+  "0.2": {
+    "tasks": 161,
+    "slots": 3220,
+    "conflicting_groups": 0,
+    "primary_mode": "grouped",
+    "total_groups": 1368,
+    "pilot_groups": 276,
+    "pilot_slots": 1472,
+    "unknown_groups": 1092
+  },
+  "0.8": {
+    "tasks": 161,
+    "slots": 3220,
+    "conflicting_groups": 0,
+    "primary_mode": "grouped",
+    "total_groups": 2977,
+    "pilot_groups": 320,
+    "pilot_slots": 414,
+    "unknown_groups": 2657
+  }
+}
