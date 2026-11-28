@@ -1,0 +1,19 @@
+{
+  "title": "Which Outputs Should We Grade? Minimax Audits for Frozen-Pool pass@k",
+  "description": "AI-assisted research note (v0.1, not peer reviewed) and exact offline-reproducible Python solver for worst-case optimal grading budgets under frozen-pool pass@k. Code is licensed under MIT; manuscript, documentation, and derived results are licensed under CC BY 4.0.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Luke6B"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "pass@k",
+    "model evaluation",
+    "minimax",
+    "partial identification",
+    "LLM evaluation"
+  ],
+  "access_right": "open"
+}
